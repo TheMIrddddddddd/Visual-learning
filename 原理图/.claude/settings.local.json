@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__sequential-thinking__sequentialthinking",
+      "mcp__mineru__parse_pdf",
+      "mcp__fetch__fetch",
+      "WebFetch(domain:www.kendryte.com)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_install",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,13 @@
+# 动物检测数据集配置
+path: /home/gan/K230/data/animal_dataset
+train: images/train
+val: images/val
+
+names:
+  0: elephant
+  1: monkey
+  2: tiger
+  3: peacock
+  4: wolf
+
+nc: 5

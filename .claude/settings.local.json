@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:developer.canaan-creative.com)",
+      "Bash(cat -A)",
+      "mcp__sequential-thinking__sequentialthinking",
+      "WebSearch",
+      "WebFetch(domain:docs.singtown.com)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

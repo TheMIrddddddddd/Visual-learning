@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__sequential-thinking__sequentialthinking",
+      "WebSearch",
+      "mcp__fetch__fetch",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "Bash(cat:*)",
+      "Bash(lsblk:*)",
+      "mcp__pdf-reader__read_local_pdf",
+      "Bash(lsusb:*)",
+      "Bash(sudo -S apt remove:*)",
+      "Bash(ls /home/gan/K230/data/animal_classfiy/*.txt)",
+      "Bash(find /home/gan/K230/data -name *.jpg)",
+      "Bash(python3 organize_dataset.py)",
+      "Bash(ls -la ~/runs/detect/train*/weights/best.pt)",
+      "Bash(ls -la ./runs/detect/train*/weights/best.pt)",
+      "Bash(ls -la /home/gan/runs/detect/train3/weights/*.onnx)",
+      "Bash(find /home/gan/K230 -name *.kmodel)",
+      "Bash(ls ~/下载/*.whl)",
+      "Bash(ls ~/Downloads/*.whl)",
+      "Bash(pip uninstall nncase -y)",
+      "Bash(pip install /home/gan/下载/nncase-2.9.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl)",
+      "Bash(pip install /home/gan/下载/nncase_kpu-2.9.0-py2.py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl)",
+      "Bash(python3 /home/gan/K230/data/convert_to_kmodel.py)",
+      "Bash(python3 convert_to_kmodel.py)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
